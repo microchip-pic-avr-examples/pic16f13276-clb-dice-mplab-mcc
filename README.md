@@ -58,11 +58,11 @@ The input is composed of two sections - an input debouncer and a one-shot genera
 
 Then, a one-shot pulse generator is implemented to enable/disable the output Flip-Flops when the user presses a button. If the one-shot was removed, the dice would roll when the user held the button.
 
-The one-shot emits a pulse when the debouncer output in the previous clock cycle is not equal to the current output of the debouncer, and the current signal is 1 (pressed). Then, the one-shot generates a pulse that causes the JK Flip-Flop to toggle on the next clock cycle. At this point, the one-shot output will become 0 since the previous values match the current.
+The one-shot emits a pulse when the debouncer output in the previous clock cycle is not equal to the current output of the debouncer, and the current signal is 1 (when pressed). Then, the one-shot generates a pulse that causes the JK Flip-Flop to toggle on the next clock cycle. At this point, the one-shot output will become 0 since the previous values match the current.
 
 ![One-Shot](./images/oneShot.PNG)
 
-The state of the outputs is shown on the LED0 of the Curiosity Nano. If the LED is ON, the output Flip-Flops maintain their state. When the LED is OFF, the output Flip-Flops can change value.
+The state of the outputs is shown on the LED0 of the Curiosity Nano. If the LED is ON, the output Flip-Flops maintain their state. When the LED is OFF, the output Flip-Flops can change the value.
 
 ### Counter
 
@@ -157,7 +157,7 @@ The following peripheral and clock configurations are set up using the MPLAB Cod
    - CLBIN0PPS: RE1 (SW0 - requires Weak Pull-Up (WPU) enable)
      <br><img src="images/mcc_pin_grid.png" width="600">
 
-To set up the hardware for this project, follow these steps:
+To set up the hardware for this project, follow the steps below:
 
 1. Build seven copies of the following circuit on a breadboard. For ease of wiring, the circuits can be placed in parallel, rather than building it like the dice dot (also known as a pip) pattern shown in step 2.
 
@@ -168,7 +168,7 @@ To set up the hardware for this project, follow these steps:
 ![Display Diagram](./images/wiringDiagram.png)
 
 3. Plug in the PIC16F13276 Curiosity Nano board.
-4. Program the Curiosity Nano board with this MPLAB X project; steps provided in the [How to Program the Curiosity Nano Board](#how-to-program-the-curiosity-nano-board) chapter
+4. Program the Curiosity Nano board with this MPLAB X project; the steps are provided in the [How to Program the Curiosity Nano Board](#how-to-program-the-curiosity-nano-board) chapter
 
 ### Full I/O Table
 
