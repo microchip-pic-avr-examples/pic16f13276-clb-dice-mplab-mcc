@@ -10,7 +10,7 @@
 
 # Zero-Software eDice — Use Case for CLB Using the PIC16F13276 Microcontroller With MCC Melody
 
-This repository provides an MPLAB® X project for the PIC16F13145 family of microcontrollers, demonstrating a fully software-based dice (eDice) application. The project utilizes the Configurable Logic Block (CLB) peripheral, which is implemented as an array of Look-Up Tables (LUTs) similar to a small FPGA, to reduce software complexity in electronic logic implementation. The application drives seven LEDs as outputs, which continuously change to simulate a rolling dice and stop when the user presses a button.
+This repository provides an MPLAB® X project for the PIC16F13276 family of microcontrollers, demonstrating a fully software-based dice (eDice) application. The project utilizes the Configurable Logic Block (CLB) peripheral, which is implemented as an array of Look-Up Tables (LUTs) similar to a small FPGA, to reduce software complexity in electronic logic implementation. The application drives seven LEDs as outputs, which continuously change to simulate a rolling dice and stop when the user presses a button.
 
 **Important:** This example contains blinking lights. If you are sensitive to flashing/blinking lights, use caution when viewing or recreating.
 
@@ -25,7 +25,7 @@ More details and code examples on the PIC16F13276 can be found at the following 
 
 ## Software Used
 
-- [MPLAB® X IDE v6.30 or newer](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_MMTCha_PIC16F13276&utm_content=pic16f13276-clb-dice-mplab-mcc-github&utm_bu=MCU08) or or [MPLAB® Tools for VS Code®](https://www.microchip.com/en-us/tools-resources/develop/mplab-tools-vs-code?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_MMTCha_PIC16F13276&utm_content=pic16f13276-clb-dice-mplab-mcc-github&utm_bu=MCU08)
+- [MPLAB® X IDE v6.30 or newer](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_MMTCha_PIC16F13276&utm_content=pic16f13276-clb-dice-mplab-mcc-github&utm_bu=MCU08) or [MPLAB® Tools for VS Code®](https://www.microchip.com/en-us/tools-resources/develop/mplab-tools-vs-code?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_MMTCha_PIC16F13276&utm_content=pic16f13276-clb-dice-mplab-mcc-github&utm_bu=MCU08)
 - [MPLAB® XC8 v3.10 or newer](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_MMTCha_PIC16F13276&utm_content=pic16f13276-clb-dice-mplab-mcc-github&utm_bu=MCU08)
 - [PIC16F1xxxx_DFP v1.29.444 or newer](https://packs.download.microchip.com/)
 
@@ -44,7 +44,7 @@ The CLB significantly reduces the software overhead associated with implementing
 
 ### Theory of Operation
 
-The CLB has a series of LUTs, similar to an FPGA. In the PIC16F13145 family of MCUs, there are 32 LUTs available. To configure the logic, use the CLB Synthesizer tool inside MCC (or the equivalent [standalone online tool](https://logic.microchip.com/clbsynthesizer/)). The logic diagrams comprise screenshots of the tool. All the configuration files (.clb and .v) are included in the example folders.
+The CLB has a series of LUTs, similar to an FPGA. In the PIC16F13276 family of MCUs, there are 32 LUTs available. To configure the logic, use the CLB Synthesizer tool inside MCC (or the equivalent [standalone online tool](https://logic.microchip.com/clbsynthesizer/)). The logic diagrams comprise screenshots of the tool. All the configuration files (.clb and .v) are included in the example folders.
 
 ![CLB Diagram](./images/CLBStructure.PNG)
 
